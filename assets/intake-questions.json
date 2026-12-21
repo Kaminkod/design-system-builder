@@ -1,0 +1,313 @@
+[
+ {
+  "section": "Project",
+  "intro": "The basics, so files and updates go to the right place.",
+  "questions": [
+   {
+    "id": "name",
+    "type": "text",
+    "label": "Product or project name",
+    "placeholder": "e.g. Northwind"
+   },
+   {
+    "id": "about",
+    "type": "longtext",
+    "label": "What is the product, in a sentence or two?",
+    "placeholder": "Who uses it and what it does"
+   },
+   {
+    "id": "save_to",
+    "type": "text",
+    "label": "Where should I save the project files?",
+    "placeholder": "e.g. ~/Desktop/Northwind",
+    "help": "The design system page, review pages, tokens and scripts all go here."
+   },
+   {
+    "id": "updates",
+    "type": "text",
+    "label": "Post progress updates anywhere? (optional)",
+    "placeholder": "e.g. Slack #northwind-design"
+   }
+  ]
+ },
+ {
+  "section": "What already exists",
+  "intro": "Tick everything you have, then paste the links or paths below.",
+  "questions": [
+   {
+    "id": "have",
+    "type": "multi",
+    "label": "What do you have today?",
+    "options": [
+     "HTML prototype",
+     "Figma screens",
+     "Figma design system or component library",
+     "An existing HTML design system page",
+     "Code / a component library",
+     "Brand guidelines",
+     "Nothing yet"
+    ]
+   },
+   {
+    "id": "link_prototype",
+    "type": "text",
+    "label": "HTML prototype: path or URL",
+    "placeholder": "file:///… or https://…",
+    "show_if": [
+     "have",
+     "HTML prototype"
+    ],
+    "files": true,
+    "help": "Or add the file itself: a single-file HTML export works best."
+   },
+   {
+    "id": "link_figma_screens",
+    "type": "text",
+    "label": "Figma screens: link",
+    "placeholder": "https://www.figma.com/design/…",
+    "show_if": [
+     "have",
+     "Figma screens"
+    ]
+   },
+   {
+    "id": "link_figma_ds",
+    "type": "text",
+    "label": "Figma design system / library: link",
+    "placeholder": "https://www.figma.com/design/…",
+    "show_if": [
+     "have",
+     "Figma design system or component library"
+    ],
+    "files": true,
+    "help": "You can also add exports: PDFs or screenshots of the library pages."
+   },
+   {
+    "id": "link_html_ds",
+    "type": "text",
+    "label": "Existing HTML design system: path or URL",
+    "placeholder": "file:///…",
+    "show_if": [
+     "have",
+     "An existing HTML design system page"
+    ],
+    "help": "I'll read its structure (sections and component names) and can start the new design system page from it. You can also add the file itself.",
+    "files": true
+   },
+   {
+    "id": "link_code",
+    "type": "text",
+    "label": "Code / component library: repo or path",
+    "placeholder": "https://github.com/… or ~/code/…",
+    "show_if": [
+     "have",
+     "Code / a component library"
+    ]
+   },
+   {
+    "id": "link_brand",
+    "type": "text",
+    "label": "Brand guidelines: link",
+    "placeholder": "PDF, Figma or website",
+    "show_if": [
+     "have",
+     "Brand guidelines"
+    ],
+    "files": true
+   }
+  ]
+ },
+ {
+  "section": "Source of truth",
+  "intro": "When two sources disagree, which one wins?",
+  "questions": [
+   {
+    "id": "truth",
+    "type": "choice",
+    "label": "First source of truth",
+    "options": [
+     "The HTML prototype",
+     "Figma screens",
+     "Code",
+     "The existing design system",
+     "Not sure yet, ask me each time"
+    ]
+   },
+   {
+    "id": "truth_notes",
+    "type": "longtext",
+    "label": "Anything I should know about the sources? (optional)",
+    "placeholder": "e.g. the Figma library is outdated; trust the prototype"
+   }
+  ]
+ },
+ {
+  "section": "Brand and platform",
+  "intro": "",
+  "questions": [
+   {
+    "id": "fonts",
+    "type": "text",
+    "label": "Fonts",
+    "placeholder": "e.g. Inter for text, JetBrains Mono for code"
+   },
+   {
+    "id": "themes",
+    "type": "choice",
+    "label": "Themes",
+    "options": [
+     "Light and dark",
+     "Light only",
+     "Dark only"
+    ]
+   },
+   {
+    "id": "platforms",
+    "type": "multi",
+    "label": "Platforms",
+    "options": [
+     "Web, desktop",
+     "Web, responsive",
+     "iOS",
+     "Android"
+    ]
+   },
+   {
+    "id": "frame",
+    "type": "text",
+    "label": "Main screen size you design at",
+    "placeholder": "e.g. 1440 × 900"
+   },
+   {
+    "id": "token_names",
+    "type": "choice",
+    "label": "Token names",
+    "options": [
+     "Keep the names we already use",
+     "Propose a new naming scheme",
+     "No tokens yet"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "Figma",
+  "intro": "",
+  "questions": [
+   {
+    "id": "figma_where",
+    "type": "choice",
+    "label": "Where should components be built?",
+    "options": [
+     "A new Figma file",
+     "A copy of a kit I'll share (I'll duplicate it)",
+     "My existing Figma file",
+     "No Figma, HTML only"
+    ]
+   },
+   {
+    "id": "figma_reuse",
+    "type": "choice",
+    "label": "If Figma already has components",
+    "options": [
+     "Build every component new",
+     "Reuse what matches and add what's missing",
+     "Decide per component with me"
+    ]
+   },
+   {
+    "id": "figma_link_target",
+    "type": "text",
+    "label": "Figma file to build in (if you have it)",
+    "placeholder": "https://www.figma.com/design/…"
+   }
+  ]
+ },
+ {
+  "section": "Design system page",
+  "intro": "The HTML page that documents everything.",
+  "questions": [
+   {
+    "id": "ds_start",
+    "type": "choice",
+    "label": "Starting point",
+    "options": [
+     "Default design system structure, empty",
+     "Default design system structure + copy my components into it",
+     "Structure built from my sources (prototype, Figma, code)",
+     "My existing page's sections, empty (components redone one by one)",
+     "Keep my existing page and layout, just add the tracker"
+    ],
+    "help": "Every option except the last gives you the new page: left panel, tracker, Old / To do / Updated marks. The default structure is a ready list of foundations, components, AI/chat parts and patterns. '+ copy my components' puts each component from your existing design system into its matching place in that structure, exactly as it looks today, marked Old until its review. The last option keeps your old page's own layout and styles."
+   },
+   {
+    "id": "ds_sections",
+    "type": "multi",
+    "label": "Sections to include",
+    "options": [
+     "Foundations (colour, type, shape, icons)",
+     "Components",
+     "Patterns and full screens",
+     "A group for AI / chat components"
+    ]
+   },
+   {
+    "id": "ds_other",
+    "type": "text",
+    "label": "Other groups you want (optional)",
+    "placeholder": "e.g. Data visualisation, Forms"
+   }
+  ]
+ },
+ {
+  "section": "How we work",
+  "intro": "",
+  "questions": [
+   {
+    "id": "flow",
+    "type": "choice",
+    "label": "Review flow per component",
+    "options": [
+     "Full: review page → comments and decisions → fixes → approval → DS page + Figma → final check",
+     "Lighter: review page → approval → DS page + Figma",
+     "Decide per component"
+    ]
+   },
+   {
+    "id": "review_unit",
+    "type": "choice",
+    "label": "Review pages: one per component or one per group?",
+    "options": [
+     "One per component (best for big or new components)",
+     "One per group, e.g. Basics, Forms (faster for small parts)",
+     "Decide as we go"
+    ]
+   },
+   {
+    "id": "extras",
+    "type": "multi",
+    "label": "Extra steps you'd like (optional)",
+    "options": [
+     "Component map first: mark each component Must / Later / Not needed",
+     "Style options: each component in 2-3 looks side by side (A / B / C)",
+     "Adjusters: tune size, corners and style per component",
+     "Kit page: components assembled into base screens, with a control panel",
+     "Component library page: everything approved on one page, with search",
+     "Design harness: rules and contracts so AI agents build with the system"
+    ]
+   },
+   {
+    "id": "approver",
+    "type": "text",
+    "label": "Who approves? (optional)",
+    "placeholder": "e.g. me, or me and the design lead"
+   },
+   {
+    "id": "notes",
+    "type": "longtext",
+    "label": "Anything else I should know?",
+    "placeholder": "Deadlines, things to avoid, people to keep in the loop"
+   }
+  ]
+ }
+]

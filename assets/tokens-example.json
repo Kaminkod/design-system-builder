@@ -1,0 +1,27 @@
+{
+  "project": "Example",
+  "draft": 1,
+  "date": "17 Nov 2026",
+  "collection": "edits",
+  "changes_title": "What this draft proposes",
+  "changes": ["<b>Naming</b>: Title Case groups, e.g. Surface/Primary ↔ --surface-primary", "<b>Values</b>: taken from the prototype"],
+  "flag": "",
+  "groups": [
+    {"name": "Surface", "base": ["#F4F4F4", "#111214"], "items": [
+      ["Surface/Primary", "#FFFFFF", "#1C1D21", "keep", "Cards, controls"],
+      ["Surface/Secondary", "#F4F4F4", "#111214", "keep", "Page panel", ["#FFFFFF", "#1C1D21"]],
+      ["Surface/Selected", "rgba(1,1,1,.06)", "rgba(255,255,255,.06)", "new", "Selected and hover"]
+    ]},
+    {"name": "Text", "base": ["#FFFFFF", "#1C1D21"], "items": [
+      ["Text/Primary", "#282B31", "#ECEDEF", "rename", "Was --text"],
+      ["Text/Secondary", "#5F636B", "#9A9EA6", "decide", "Check contrast"]
+    ]}
+  ],
+  "sizes": [["Caption", 12, 16, "0", ""], ["Body", 14, 20, "0", ""], ["Title", 16, 24, "0", ""], ["Header", 20, 28, "-0.01em", ""], ["Display", 28, 36, "-0.02em", ""]],
+  "weights": [["Regular", 400], ["Medium", 500], ["Semi-Bold", 600], ["Bold", 700]],
+  "space": [["Space/1", 4], ["Space/2", 8], ["Space/3", 12], ["Space/4", 16], ["Space/6", 24]],
+  "radius": [["Radius/SM", 6], ["Radius/MD", 8], ["Radius/LG", 12], ["Radius/Full", 999]],
+  "shadows": [["Shadow/Card", "0 4px 14px rgba(0,0,0,.04)", "0 4px 14px rgba(0,0,0,.35)"]],
+  "motion": [["Motion/Fast", "150ms", "cubic-bezier(.4,0,.2,1)", "Hover, press"]],
+  "layout": [["Layout/Content-Max", "816px"]]
+}

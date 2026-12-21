@@ -1,0 +1,309 @@
+{
+ "project": "Project name",
+ "subtitle": "Design system · clean start",
+ "intro": "Tokens, components and patterns, each added here once its review is approved.",
+ "sections": [
+  {
+   "id": "color",
+   "group": "Foundations",
+   "title": "Color",
+   "lede": "Every colour token, light and dark.",
+   "items": [
+    {
+     "id": "color-surfaces",
+     "title": "Surfaces",
+     "match": "surface|background"
+    },
+    {
+     "id": "color-text",
+     "title": "Text",
+     "match": "^text"
+    },
+    {
+     "id": "color-lines",
+     "title": "Lines and focus",
+     "match": "border|line|focus|stroke"
+    },
+    {
+     "id": "color-action",
+     "title": "Action and signal",
+     "match": "action|brand|accent|primary|gold|signal"
+    },
+    {
+     "id": "color-status",
+     "title": "Status",
+     "match": "states?|status|success|error|warning"
+    },
+    {
+     "id": "color-charts",
+     "title": "Chart series",
+     "match": "chart|data"
+    }
+   ],
+   "match": "colou?r|palette"
+  },
+  {
+   "id": "type",
+   "group": "Foundations",
+   "title": "Typography",
+   "match": "typograph|font|text styles?"
+  },
+  {
+   "id": "shape",
+   "group": "Foundations",
+   "title": "Shape, elevation, spacing, motion",
+   "items": [
+    {
+     "id": "shape-radius",
+     "title": "Radius",
+     "match": "radius"
+    },
+    {
+     "id": "shape-elevation",
+     "title": "Elevation",
+     "match": "elevation|shadow"
+    },
+    {
+     "id": "shape-spacing",
+     "title": "Spacing",
+     "match": "spacing"
+    },
+    {
+     "id": "shape-layout",
+     "title": "Layout constants",
+     "match": "layout|grid"
+    },
+    {
+     "id": "shape-motion",
+     "title": "Motion",
+     "match": "motion|animation"
+    }
+   ],
+   "match": "radius|shape|elevation|shadow|spacing|motion|layout"
+  },
+  {
+   "id": "icons",
+   "group": "Foundations",
+   "title": "Icons",
+   "match": "icon set|icons?$"
+  },
+  {
+   "id": "buttons",
+   "group": "Components",
+   "title": "Buttons",
+   "items": [
+    {
+     "id": "buttons-button",
+     "title": "Button",
+     "match": "button"
+    },
+    {
+     "id": "buttons-icon",
+     "title": "Icon button",
+     "match": "icon button"
+    },
+    {
+     "id": "buttons-group",
+     "title": "Button group",
+     "match": "button group"
+    }
+   ],
+   "match": "button"
+  },
+  {
+   "id": "badges",
+   "group": "Components",
+   "title": "Badges and chips",
+   "match": "badge|chip|tag|state colou?r|status icon|trend|evidence"
+  },
+  {
+   "id": "forms",
+   "group": "Components",
+   "title": "Form controls",
+   "items": [
+    {
+     "id": "forms-input",
+     "title": "Input",
+     "match": "input|search|textarea"
+    },
+    {
+     "id": "forms-field",
+     "title": "Field (label, help, error)",
+     "match": "field"
+    },
+    {
+     "id": "forms-select",
+     "title": "Select and dropdown menu",
+     "match": "select|dropdown|menu"
+    },
+    {
+     "id": "forms-checks",
+     "title": "Checkbox, radio and switch",
+     "match": "checkbox|radio|switch"
+    },
+    {
+     "id": "forms-toggle",
+     "title": "Toggle group",
+     "match": "toggle|filter"
+    }
+   ],
+   "match": "input|field|select|dropdown|checkbox|radio|switch|toggle|textarea|search|filter|form"
+  },
+  {
+   "id": "nav",
+   "group": "Components",
+   "title": "Navigation",
+   "items": [
+    {
+     "id": "nav-tabs",
+     "title": "Tabs",
+     "match": "tab"
+    },
+    {
+     "id": "nav-breadcrumb",
+     "title": "Breadcrumb",
+     "match": "breadcrumb"
+    },
+    {
+     "id": "nav-sidebar",
+     "title": "Sidebar",
+     "match": "sidebar"
+    }
+   ],
+   "match": "tab|breadcrumb|sidebar|navigation|pagination"
+  },
+  {
+   "id": "feedback",
+   "group": "Components",
+   "title": "Feedback and overlays",
+   "items": [
+    {
+     "id": "feedback-tooltip",
+     "title": "Tooltip",
+     "match": "tooltip"
+    },
+    {
+     "id": "feedback-toast",
+     "title": "Toast",
+     "match": "toast"
+    },
+    {
+     "id": "feedback-dialog",
+     "title": "Dialog",
+     "match": "dialog|modal"
+    },
+    {
+     "id": "feedback-empty",
+     "title": "Empty, loading and skeleton",
+     "match": "empty|loading|skeleton"
+    }
+   ],
+   "match": "tooltip|toast|dialog|modal|progress|skeleton|empty|loading|alert"
+  },
+  {
+   "id": "display",
+   "group": "Components",
+   "title": "Display",
+   "items": [
+    {
+     "id": "display-avatar",
+     "title": "Avatar",
+     "match": "avatar"
+    },
+    {
+     "id": "display-icontile",
+     "title": "Icon tile",
+     "match": "icon tile"
+    },
+    {
+     "id": "display-card",
+     "title": "Card",
+     "match": "card"
+    },
+    {
+     "id": "display-table",
+     "title": "Table",
+     "match": "table"
+    },
+    {
+     "id": "display-sectionhead",
+     "title": "Section head",
+     "match": "section head"
+    }
+   ],
+   "match": "avatar|card|table|board|list|section head|stat"
+  },
+  {
+   "id": "chat",
+   "group": "AI and chat",
+   "title": "Chat components",
+   "items": [
+    {
+     "id": "chat-messages",
+     "title": "Messages",
+     "match": "message|bubble"
+    },
+    {
+     "id": "chat-composer",
+     "title": "Composer",
+     "match": "composer|prompt"
+    },
+    {
+     "id": "chat-suggestions",
+     "title": "Suggestions",
+     "match": "suggestion"
+    },
+    {
+     "id": "chat-header",
+     "title": "Chat header",
+     "match": "chat header"
+    },
+    {
+     "id": "chat-history",
+     "title": "History list",
+     "match": "history|thread"
+    },
+    {
+     "id": "chat-actions",
+     "title": "Answer actions and feedback",
+     "match": "answer actions|feedback"
+    }
+   ],
+   "match": "chat|message|composer|suggestion|prompt|thread"
+  },
+  {
+   "id": "shell",
+   "group": "Patterns",
+   "title": "App shell",
+   "match": "shell|app frame"
+  },
+  {
+   "id": "page-header",
+   "group": "Patterns",
+   "title": "Page header and toolbar",
+   "match": "page header|toolbar|header"
+  },
+  {
+   "id": "list-page",
+   "group": "Patterns",
+   "title": "List / table page",
+   "match": "list page|table page"
+  },
+  {
+   "id": "detail-drawer",
+   "group": "Patterns",
+   "title": "Detail drawer",
+   "match": "drawer|panel"
+  },
+  {
+   "id": "chat-new",
+   "group": "Patterns",
+   "title": "Chat: new conversation"
+  },
+  {
+   "id": "chat-conversation",
+   "group": "Patterns",
+   "title": "Chat: conversation"
+  }
+ ]
+}

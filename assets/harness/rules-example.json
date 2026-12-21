@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "note": "Every rule the harness checks. Add only after the designer approves. id = <area>.<rule>.",
+ "rules": [
+  {"id": "color.no-raw-hex", "title": "No raw colours", "severity": "error", "check": "lint", "applies_to": ["*"],
+   "rule": "Colours come from the colour variables, never a hex or rgb() value.",
+   "fix": "Use the var(--…) from the tokens file; if none fits, list it for the designer.", "source": "<designer, date>"},
+  {"id": "button.one-main-per-area", "title": "One main action per area", "severity": "error", "check": "ai-review", "applies_to": ["Button"],
+   "rule": "Each area (page header, dialog footer, card, panel bar) has at most one Primary button.",
+   "fix": "Make the other actions Secondary or Ghost.", "source": "<designer, date>"},
+  {"id": "button.group-main-last", "title": "Main action last", "severity": "warning", "check": "ai-review", "applies_to": ["Button"],
+   "rule": "In a button group the main action is the last (rightmost) button.",
+   "fix": "Reorder the group.", "source": "<designer, date>"}
+ ]
+}
